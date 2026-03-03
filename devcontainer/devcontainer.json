@@ -1,0 +1,14 @@
+{
+  "name": "CatPawPlay",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:18",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [2333, 9321],
+  "postCreateCommand": "docker pull woleigedouer/catpawplay:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-azuretools.vscode-docker"]
+    }
+  }
+}
